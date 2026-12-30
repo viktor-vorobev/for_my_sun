@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f2ece5"><title>Для тебя, Солнышко ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--paper:#f3ede6;--ink:#463b36;--muted:#89796f;--rose:#b77e79;--white:#fffdf9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;z-index:5;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}
+.wrap{width:min(930px,91vw);margin:auto}.hero{min-height:96svh;display:grid;place-items:center;text-align:center;padding:70px 20px;position:relative}
+.eyebrow{font-size:10px;letter-spacing:.27em;text-transform:uppercase;color:var(--muted)}
+h1,h2,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:500}h1{font-size:clamp(50px,10vw,98px);line-height:1.02;margin:24px 0 18px}h1 em{color:var(--rose)}
+.intro{max-width:450px;margin:auto;color:var(--muted);font-size:14px;line-height:1.9}
+.seal{margin:34px auto 0;border:1px solid var(--rose);color:var(--rose);background:transparent;border-radius:50%;width:58px;height:58px;font-size:23px;cursor:pointer;transition:.25s}.seal:hover{background:var(--rose);color:white;transform:rotate(-12deg)}
+.hint{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#a89a8e;margin-top:12px}
+.section{padding:65px 0}.head{text-align:center;margin-bottom:32px}h2{font-size:clamp(32px,6vw,48px);margin:10px 0}.sub{font-size:13px;color:var(--muted);line-height:1.8}
+.letter{max-width:680px;margin:auto;background:var(--white);padding:clamp(28px,6vw,58px);box-shadow:0 12px 35px #6b574015;position:relative;transform:rotate(-.4deg)}.letter:before{content:"";position:absolute;inset:10px;border:1px solid #e8dfd5;pointer-events:none}
+.letter p{font-family:'Playfair Display',Georgia,serif;font-size:clamp(17px,2.6vw,21px);line-height:1.85;margin:0 0 18px}.sign{text-align:right;color:var(--rose);font-style:italic;font-size:25px!important;margin:28px 0 0!important}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;align-items:start}
+.polaroid{background:var(--white);padding:10px 10px 40px;box-shadow:0 10px 25px #55463818;position:relative;transition:transform .25s}.polaroid:hover{transform:translateY(-5px) rotate(0deg)}
+.polaroid:nth-child(1){grid-column:1/6;transform:rotate(-3deg)}.polaroid:nth-child(2){grid-column:7/13;margin-top:48px;transform:rotate(3deg)}.polaroid:nth-child(3){grid-column:2/7;margin-top:14px;transform:rotate(2deg)}.polaroid:nth-child(4){grid-column:8/13;margin-top:36px;transform:rotate(-2deg)}.polaroid:nth-child(5){grid-column:1/5;margin:20px 0 0;transform:rotate(-2deg)}.polaroid:nth-child(6){grid-column:5/9;margin-top:65px;transform:rotate(2deg)}.polaroid:nth-child(7){grid-column:9/13;margin-top:18px;transform:rotate(-3deg)}.polaroid:nth-child(8){
+    grid-column:1/7;
+    margin-top:20px;
+    transform:rotate(2deg);
+}
+
+.polaroid:nth-child(9){
+    grid-column:7/13;
+    margin-top:55px;
+    transform:rotate(-2deg);
+}
+.photo{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:linear-gradient(145deg,#e5d9cd,#c9b6a8)}.caption{position:absolute;bottom:11px;left:6px;right:6px;text-align:center;font-family:'Playfair Display',Georgia,serif;font-style:italic;color:#76675e;font-size:14px}
+.traits{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:650px;margin:30px auto 0}.trait{background:#fffdf9b8;border:1px solid #e5d9ce;padding:18px;text-align:center;font-family:'Playfair Display',Georgia,serif;font-size:19px;color:#715d56}.trait span{display:block;color:var(--rose);font-family:'DM Sans';font-size:10px;letter-spacing:.15em;text-transform:uppercase;margin-top:7px}
+.interactive{max-width:660px;margin:70px auto 0;text-align:center;padding:0 16px}.interactive p{font-family:'Playfair Display',Georgia,serif;font-size:clamp(20px,3vw,27px);line-height:1.65}
+.btn{margin:12px 6px 0;padding:13px 20px;border:1px solid var(--rose);background:transparent;color:var(--rose);font:500 10px 'DM Sans';letter-spacing:.13em;text-transform:uppercase;cursor:pointer;transition:.2s}.btn:hover{background:var(--rose);color:white}
+.answer{display:none;margin:22px auto 0;max-width:520px;padding:23px;background:var(--white);font-family:'Playfair Display',Georgia,serif;font-size:21px;line-height:1.65;box-shadow:0 8px 25px #55463812}.answer.show{display:block;animation:appear .4s ease}
+footer{text-align:center;padding:65px 20px 45px;color:var(--muted)}footer .heart{font-size:28px;color:var(--rose);margin-bottom:12px}footer small{font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.fade{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}.fade.visible{opacity:1;transform:none}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:600px){.hero{min-height:88svh}.gallery{gap:12px}.polaroid{padding:7px 7px 34px}.polaroid:nth-child(1){grid-column:1/7}.polaroid:nth-child(2){grid-column:7/13;margin-top:35px}.polaroid:nth-child(3){grid-column:1/7;margin-top:8px}.polaroid:nth-child(4){grid-column:7/13;margin-top:35px}.polaroid:nth-child(5){grid-column:1/6;margin-top:8px}.polaroid:nth-child(6){grid-column:6/13;margin-top:38px}.polaroid:nth-child(7){grid-column:3/11;margin-top:8px}.caption{font-size:11px;bottom:9px}.section{padding:48px 0}.traits{gap:8px}.trait{font-size:16px;padding:14px 8px}}.polaroid:nth-child(8){
+    grid-column:1/7;
+    margin-top:8px;
+}
+
+.polaroid:nth-child(9){
+    grid-column:7/13;
+    margin-top:35px;
+}
+</style></head>
+<body>
+<header class="hero"><div>
+<div class="eyebrow">a tiny birthday surprise · made just for you</div>
+<h1>Сегодня<br><em>твой день,</em><br>Солнышко.</h1>
+<p class="intro">И это отличный повод ещё раз напомнить тебе, какая ты чудесная. Здесь всё — для тебя. ♡</p>
+<button class="seal" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})" aria-label="Открыть письмо">♡</button>
+<div class="hint">тебе сюда · листай</div></div></header>
+<main>
+<section class="section wrap fade" id="letter"><div class="head"><div class="eyebrow">a little birthday letter</div><h2>С днём рождения, любимая</h2><div class="sub">Сегодня официально разрешается принимать комплименты без ограничений.</div></div>
+<article class="letter">
+<p>Моя маленькая,</p>
+<p>С днём рождения! Желаю тебе побольше поводов улыбаться, поменьше поводов переживать и чтобы всё хорошее, о чём ты мечтаешь, потихоньку становилось реальностью.</p>
+<p>Ты удивительно нежная, добрая и заботливая. Ты умеешь делать рядом с собой уютнее, смешнее и просто лучше. А ещё ты очень красивая — но, надеюсь, ты и без этой открытки уже в курсе.</p>
+<p>Оставайся такой же милой, смешной, искренней и настоящей. Не сомневайся в себе, береги свои мечты, чаще балуй себя и помни: ты заслуживаешь самого прекрасного — не только сегодня, а каждый день.</p>
+<p>Пусть этот год принесёт тебе много счастливых событий, приятных сюрпризов, новых впечатлений и исполнения желаний. А я постараюсь добавлять в него побольше улыбок и поводов для смеха.</p>
+<p class="sign">Очень тебя люблю. Твой кот♡</p>
+</article></section>
+<section class="section wrap fade"><div class="head"><div class="eyebrow">a few things about you</div><h2>Ты — это...</h2><div class="sub">Небольшой список. Вообще-то он гораздо длиннее.</div></div>
+<div class="traits">
+<div class="trait">Нежность<span>в которой уютно</span></div>
+<div class="trait">Доброта<span>которую замечают</span></div>
+<div class="trait">Красота<span>и не только внешняя</span></div>
+<div class="trait">Юмор<span>с которым не соскучишься</span></div>
+<div class="trait">Милота<span>иногда совершенно нечестная</span></div>
+<div class="trait">Забота<span>которая чувствуется</span></div>
+<div class="trait">Смех<span>даже когда грустно</span></div>
+<div class="trait">Любовь<span>которая не гаснет</span></div>
+</div></section>
+<section class="section wrap fade"><div class="head"><div class="eyebrow">little pieces of happiness</div><h2>Ты в любимых кадрах</h2><div class="sub">Половина — чтобы любоваться тобой. Половина — чтобы сохранить наши хорошие моменты.</div></div>
+<div class="gallery">
+<figure class="polaroid"><img class="photo" src="photos/first.jpg" alt="Фотография 1"><figcaption class="caption">Ну разве не чудо?</figcaption></figure>
+<figure class="polaroid"><img class="photo" src="photos/love.jpg" alt="Фотография 2"><figcaption class="caption">Обожаю тебя</figcaption></figure>
+<figure class="polaroid"><img class="photo" src="photos/smile.jpg" alt="Фотография 3"><figcaption class="caption">Лучшая улыбка</figcaption></figure>
+<figure class="polaroid"><img class="photo" src="photos/remembers.jpg" alt="Фотография 5"><figcaption class="caption">Ещё одно тёплое воспоминание</figcaption></figure>
+<figure class="polaroid"><img class="photo" src="photos/together.jpg" alt="Фотография 6"><figcaption class="caption">Вместе — хорошо</figcaption></figure>
+<figure class="polaroid"><img class="photo" src="photos/friends.jpg" alt="Фотография 7"><figcaption class="caption">Они тоже поздравляют</figcaption></figure>
+<figure class="polaroid"><img class="photo" src="photos/cat.jpg" alt="Фотография 8"><figcaption class="caption">И он тоже</figcaption></figure>
+<figure class="polaroid"><img class="photo" src="photos/details.jpg" alt="Фотография 9"><figcaption class="caption">Красота в деталях</figcaption></figure>
+<figure class="polaroid"><img class="photo" src="photos/yeys.jpg" alt="Фотография 10"><figcaption class="caption">Обожаю эти глазки</figcaption></figure>
+</div></section>
+<section class="interactive fade"><div class="eyebrow">birthday bonus</div><p>Солнышко, выбери конвертик. Внутри — маленькое напоминание специально для тебя.</p>
+<button class="btn" data-msg="Ты невероятная. И да, это официальное заключение, обжалованию не подлежит. ♡">♡ № 1</button>
+<button class="btn" data-msg="Пожалуйста, сегодня принимай комплименты, вкусности и заботу в неограниченном количестве.">♡ № 2</button>
+<button class="btn" data-msg="Если вдруг забудешь, какая ты классная, возвращайся сюда. Я оставил тебе напоминание.">♡ № 3</button>
+<div class="answer" id="answer">Выбери конвертик ♡</div>
+</section>
+</main><footer><div class="heart">♡</div><small>сделано с любовью · для Солнышка</small></footer>
+<script>
+document.querySelectorAll('.btn').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById('answer');a.textContent=b.dataset.msg;a.classList.remove('show');void a.offsetWidth;a.classList.add('show')}));
+const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');ob.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.fade').forEach(e=>ob.observe(e));
+</script></body></html>
